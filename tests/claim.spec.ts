@@ -19,7 +19,7 @@ myTest.describe('Claim Page', () => {
         await expect(createClaimRequestHeader).toBeVisible();
     });
 
-    myTest.only('Verify the claim is assign', async ({ page, startPage }) => {
+    myTest('Verify the claim is assign', async ({ page, startPage }) => {
         const claimPage = new ClaimPage(page);
         await claimPage.clickClaimOption();
         await claimPage.clcikAssignClaimButton();
