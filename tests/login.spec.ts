@@ -8,7 +8,7 @@ myTest('Successful login with valid credentials', async ({ page, startPage }) =>
 
 });
 
-myTest.only('Verify after clicking Login button and blank fields', async ({ page }) => {
+myTest('Verify after clicking Login button and blank fields', async ({ page }) => {
   const loginPage = new LoginPage(page)
   await page.goto('/');
   await loginPage.clickLoginBtn();
